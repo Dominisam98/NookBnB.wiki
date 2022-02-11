@@ -18,6 +18,10 @@
 | created_at  | datetime  |not null               |
 | updated_at  | datetime  |not null               |
 
+* userId references Users table
+* homeId references Homes table
+
+
 ## Bookings
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -28,6 +32,8 @@
 | endDate     |    datetime  | not null              |
 | created_at  |    datetime  | not null              |
 | updated_at  |    datetime  | not null              |
+* userId references Users table
+* homeId references Homes table
 
 ## Homes
 | column name | data type | details               |
@@ -42,6 +48,8 @@
 | country     |    string      | not null              |
 | created_at  |    datetime  | not null              |
 | updated_at  |    datetime  | not null              |
+* userId references Users table
+
 
 ## Images
 | column name | data type | details               |
@@ -52,4 +60,6 @@
 | url         |    string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              | 
+
+* homeId references Homes table
 
