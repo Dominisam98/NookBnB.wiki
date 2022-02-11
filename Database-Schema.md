@@ -12,7 +12,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer      |not null, primary key  |
-| spotId      | integer   |not null, foreign key  |
+| homeId      | integer   |not null, foreign key  |
 | userId      | integer      |not null, foreign key  |
 | review      | string      |not null               |
 | created_at  | datetime  |not null               |
@@ -22,14 +22,14 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key           |
-| spotId      |integer      | not null, foreign key |
+| homeId      |integer      | not null, foreign key |
 | userId      | integer   | not null, foreign key |
 | startDate   | datetime  | not null              |
 | endDate     |    datetime  | not null              |
 | created_at  |    datetime  | not null              |
 | updated_at  |    datetime  | not null              |
 
-## Spots
+## Homes
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer      | not null, primary key |
@@ -48,7 +48,7 @@
 |-------------|-----------|-----------------------|
 | Column Name |    Data Type | Details               |
 | id          | integer   | not null, primary key |
-| spotId      |    integer   | not null, foreign key |
+| homeId      |   integer   | not null, foreign key |
 | url         |    string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              | 
