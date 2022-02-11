@@ -42,3 +42,14 @@
 | country     |    string      | not null              |
 | created_at  |    datetime  | not null              |
 | updated_at  |    datetime  | not null              |
+
+## Images
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| Column Name |    Data Type | Details               |
+| id          | integer   | not null, primary key |
+| spotId      |    integer   | not null, foreign key |
+| url         |    string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              | 
+
