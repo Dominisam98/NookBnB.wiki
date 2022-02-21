@@ -4,7 +4,7 @@
 # 2. CREATE/Update/View/Delete Reviews
 * User's will be able to go to a home's page and leave their opinion or experience in that home. You will also be able to read other reviews that were left on that home. If need be you can edit and delete the review's that you left.
 
-#3. Create/Delete Booking
+# 3. Create/Delete Booking
 * You are able to book an existing home and also you can cancel that booking.
 
 # 4. User Login/Logout/ Demo
