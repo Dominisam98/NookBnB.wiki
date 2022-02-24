@@ -26,8 +26,8 @@ Viewing Homes
 As a logged in  user, I want to be able to view the homes that have been created.
 
 ##When I'm on the /homes page:
-I can view spots that have been posted.
-So that I can read and interact with the spots that were posted by other users.
+I can view homes that have been posted.
+So that I can read and interact with the homes that were posted by other users.
 
 
 ## When I'm on the /homes/:id page:
@@ -39,16 +39,11 @@ I can click "Edit" to make permanent changes to homes I have posted.
 ## Deleting homes
 As a logged in user, I want to be able to delete my home by clicking a Delete button 
 Booking
-Create Booking
-As a logged in user, I want to be able to Book a home.
-## When I'm on the /homes/:id page:
-I can Book a home if it is available.
-So that I can Book a home posted by another User.
 Reviews
 ## Create Reviews
 As a logged in user, I want to be able to leave a Review on a home.
 ## When I'm on the /homes/:id page:
-I can Review a home.
+I can Review a home if that home isn't one that I posted.
 So that I can let other users known about my opinion.
 ## Viewing Reviews
 As a logged out user, I want to be able to view a specific home and the associated Reviews.
