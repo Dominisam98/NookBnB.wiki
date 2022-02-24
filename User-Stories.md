@@ -64,7 +64,7 @@ So that when I realize I shouldn't have Booked those dates, I can delete it.
 Reviews
 ## Create Reviews
 As a logged in user, I want to be able to leave a Review on a home.
-## When I'm on the /spots/:id page:
+## When I'm on the /homes/:id page:
 I can Review a home.
 So that I can let other users known about my opinion.
 ## Viewing Reviews
