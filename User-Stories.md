@@ -31,7 +31,7 @@ So that I can read and interact with the spots that were posted by other users.
 
 
 ## When I'm on the /homes/:id page:
-I can view the content of the home, as well as the associated reviews and information.
+I can view the content of the home, as well as the associated reviews and information. I also can edit and delete the homes.
 
 ## Updating Homes
 As a logged in user, I want to be able to edit my home  by clicking an Edit button.
@@ -41,26 +41,9 @@ As a logged in user, I want to be able to delete my home by clicking a Delete bu
 Booking
 Create Booking
 As a logged in user, I want to be able to Book a home.
-## When I'm on the /spots/:id page:
+## When I'm on the /homes/:id page:
 I can Book a home if it is available.
 So that I can Book a home posted by another User.
-## Viewing Bookings
-## As a logged out user, I want to be able to view a specific home and the associated Bookings.
-## When I'm on the /homes/:id page:
-I can view the information of the home, as well as the associated Bookings.
-## As a logged in user, I want to be able to view a specific home and its associated Reviews and Bookings.
-## When I'm on the /homes/:id page:
-I can view the content of the home, as well as the associated Reviews and Bookings.
-## Updating Bookings
-## As a logged in user, I want to be able to edit my Bookings by clicking an Edit button associated with the Booking.
-## When I'm on the /spots/:id or /users/:id/homes pages:
-I can click "Edit" to make permanent changes to the Booking I have posted.
-So that I can fix any errors I make in my Bookings.
-Deleting Bookings
-## As a logged in user, I want to be able to delete my Bookings by clicking a Delete button associated with the Bookings.
-## When I'm on the /homes/:id or /users/:id/homes pages:
-I can click "Delete" to permanently delete a Booking I have posted.
-So that when I realize I shouldn't have Booked those dates, I can delete it.
 Reviews
 ## Create Reviews
 As a logged in user, I want to be able to leave a Review on a home.
